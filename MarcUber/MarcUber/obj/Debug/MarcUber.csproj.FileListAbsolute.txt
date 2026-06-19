@@ -1,0 +1,8 @@
+C:\Users\aluno\source\repos\MarcUber\MarcUber\bin\Debug\MarcUber.exe.config
+C:\Users\aluno\source\repos\MarcUber\MarcUber\bin\Debug\MarcUber.exe
+C:\Users\aluno\source\repos\MarcUber\MarcUber\bin\Debug\MarcUber.pdb
+C:\Users\aluno\source\repos\MarcUber\MarcUber\obj\Debug\MarcUber.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\MarcUber\MarcUber\obj\Debug\MarcUber.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\MarcUber\MarcUber\obj\Debug\MarcUber.exe
+C:\Users\aluno\source\repos\MarcUber\MarcUber\obj\Debug\MarcUber.pdb
+C:\Users\aluno\source\repos\MarcUber\MarcUber\obj\Debug\MarcUber.exe.config
